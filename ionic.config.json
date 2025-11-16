@@ -1,0 +1,7 @@
+{
+  "name": "temp-sidemenu",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
