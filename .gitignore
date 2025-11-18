@@ -68,3 +68,15 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# Firebase
+.firebase
+*-debug.log
+.runtimeconfig.json
+
+# ... existing ignore rules
+
+# FIREBASE/ENVIRONMENT SECRETS
+# Critical: Ignore the production file and any dedicated secrets file
+src/environments/environment.prod.ts
+src/environments/secrets.ts
