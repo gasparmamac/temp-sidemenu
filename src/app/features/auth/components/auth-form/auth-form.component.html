@@ -1,0 +1,30 @@
+<form [formGroup]="authForm">
+  <ion-list lines="none">
+    <ion-item
+      ><ion-input
+        formControlName="email"
+        class="ion-margin-vertical"
+        type="email"
+        label="Email"
+        labelPlacement="floating"
+        fill="outline"
+    /></ion-item>
+    <ion-item
+      ><ion-input
+        formControlName="password"
+        class="ion-margin-vertical"
+        type="password"
+        label="Password"
+        labelPlacement="floating"
+        fill="outline"
+    /></ion-item>
+    <ion-button
+      expand="block"
+      class="ion-margin"
+      (click)="login()"
+      [disabled]="authForm.invalid"
+      ><ion-icon name="log-in-outline" slot="start" size="round"></ion-icon
+      >login</ion-button
+    >
+  </ion-list>
+</form>

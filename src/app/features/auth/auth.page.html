@@ -1,0 +1,18 @@
+<ion-content [fullscreen]="true">
+  <section>
+    <ion-list lines="none">
+      <ion-item>
+        <ion-text><h1>Nice to see you again.</h1></ion-text>
+      </ion-item>
+      <app-auth-form (authFormValue)="formValue"></app-auth-form>
+      <ion-item class="ion-text-center">
+        <ion-label
+          >Don't have an account yet? <a href="#">Sign up here!</a></ion-label
+        >
+      </ion-item>
+      <ion-item class="ion-text-center">
+        <ion-label>Or</ion-label>
+      </ion-item>
+    </ion-list>
+    <app-google-pill></app-google-pill></section
+></ion-content>
